@@ -16,8 +16,12 @@ Course materials such as lecture slides, assignments and announcements are sprea
 
 ## Target Users
 
-_To be added._
+- Students taking a course, who need one place for slides, notes and past exams instead of searching group chats.
+- Instructors and teaching assistants, who share material and announcements with the whole class at once.
+- Student teams working on group projects, who need a shared folder with clear access.
 
 ## Benefits
 
-_To be added._
+- One place instead of many: files stop being scattered across WhatsApp, email and personal drives.
+- Always the latest version: the instructor uploads once and everyone opens the same file.
+- Nothing gets lost: files stay available when a student changes phone or leaves a group chat.
