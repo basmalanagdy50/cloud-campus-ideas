@@ -25,3 +25,7 @@ Course materials such as lecture slides, assignments and announcements are sprea
 - One place instead of many: files stop being scattered across WhatsApp, email and personal drives.
 - Always the latest version: the instructor uploads once and everyone opens the same file.
 - Nothing gets lost: files stay available when a student changes phone or leaves a group chat.
+
+## Team reflection
+
+The main thing we learned is that the same GitHub flow works for a two-page README as for code: a repository, three issues, one branch each, and a pull request from each of us. The easiest step was writing the README sections once the headings and the issues were there, because the work was already split. The hardest step was the first pull request, because main still looked empty until the merge and we had to check which branch it was comparing against. Reviewing each other's pull request made us read the other person's section properly instead of skimming it. Next time we would agree on who writes which section before starting, because we both ended up editing the same README.
